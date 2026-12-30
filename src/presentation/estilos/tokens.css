@@ -1,0 +1,40 @@
+/* Tokens da marca Soneca da Promoção. Veja .agents/skills/design-soneca/SKILL.md */
+:root {
+  --noite-950: #07061a;
+  --noite-900: #0c0a26;
+  --noite-800: #151239;
+  --noite-700: #1e1a4d;
+  --noite-600: #2b2566;
+
+  --linha: rgb(255 255 255 / 0.09);
+  --linha-forte: rgb(255 255 255 / 0.16);
+
+  --texto: #f5f3ff;
+  --texto-mudo: #b9b4e0;
+  --texto-fraco: #8f8aba;
+
+  --amarelo: #ffd93b;
+  --amarelo-forte: #ffc400;
+  --laranja: #ff7a1a;
+  --ciano: #3fd8ff;
+  --roxo: #7b5cff;
+  --rosa: #ff4d8d;
+  --verde: #3ee08f;
+  --telegram: #2aabee;
+
+  --fonte-titulo: 'Fredoka Variable', 'Fredoka', system-ui, sans-serif;
+  --fonte-texto: 'Inter Variable', 'Inter', system-ui, sans-serif;
+
+  --raio-p: 10px;
+  --raio-m: 16px;
+  --raio-g: 24px;
+
+  --sombra-cartao: inset 0 1px 0 rgb(255 255 255 / 0.06), 0 20px 40px -24px rgb(0 0 0 / 0.7);
+  --brilho-ciano: 0 0 0 1px rgb(63 216 255 / 0.45), 0 22px 50px -18px rgb(63 216 255 / 0.4);
+
+  --largura: 1180px;
+  --altura-cabecalho: 68px;
+  --transicao: 180ms cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  color-scheme: dark;
+}

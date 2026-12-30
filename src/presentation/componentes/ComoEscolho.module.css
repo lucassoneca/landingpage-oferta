@@ -1,0 +1,64 @@
+.grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.cartao {
+  position: relative;
+  display: grid;
+  align-content: start;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--linha);
+  border-radius: var(--raio-g);
+  background: linear-gradient(180deg, rgb(30 26 77 / 0.7), rgb(21 18 57 / 0.5));
+  box-shadow: var(--sombra-cartao);
+}
+
+.numero {
+  position: absolute;
+  top: 0.75rem;
+  right: 1rem;
+  font-family: var(--fonte-titulo);
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: rgb(255 255 255 / 0.05);
+}
+
+.icone {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 0.4rem;
+  border-radius: 14px;
+  background: rgb(63 216 255 / 0.12);
+  color: var(--ciano);
+  box-shadow: inset 0 0 0 1px rgb(63 216 255 / 0.3);
+}
+
+.titulo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.texto {
+  color: var(--texto-mudo);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 980px) {
+  .grade {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 540px) {
+  .grade {
+    grid-template-columns: 1fr;
+  }
+}

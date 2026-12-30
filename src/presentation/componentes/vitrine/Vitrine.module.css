@@ -1,0 +1,92 @@
+.topo {
+  margin-bottom: 1.75rem;
+}
+
+.avisoExemplo {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgb(255 217 59 / 0.35);
+  border-radius: var(--raio-m);
+  background: rgb(255 217 59 / 0.07);
+  color: #fbe9a6;
+  font-size: 0.9rem;
+}
+
+.avisoExemplo svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--amarelo);
+}
+
+.avisoExemplo code {
+  padding: 0.05rem 0.35rem;
+  border-radius: 6px;
+  background: rgb(0 0 0 / 0.3);
+  font-size: 0.85em;
+  word-break: break-all;
+}
+
+.resumo {
+  margin-bottom: 1rem;
+  color: var(--texto-fraco);
+  font-size: 0.9rem;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 262px), 1fr));
+  gap: 1.25rem;
+}
+
+.grade > li {
+  display: flex;
+}
+
+.esqueleto {
+  height: 520px;
+  border-radius: var(--raio-g);
+  background: linear-gradient(100deg, var(--noite-800) 30%, var(--noite-700) 50%, var(--noite-800) 70%);
+  background-size: 300% 100%;
+  animation: brilho 1.4s linear infinite;
+}
+
+@keyframes brilho {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -50% 0;
+  }
+}
+
+.vazio {
+  display: grid;
+  justify-items: center;
+  gap: 0.6rem;
+  padding: 4rem 1.5rem;
+  border: 1px dashed var(--linha-forte);
+  border-radius: var(--raio-g);
+  color: var(--texto-mudo);
+  text-align: center;
+}
+
+.vazio h3 {
+  font-family: var(--fonte-titulo);
+  font-size: 1.4rem;
+  color: var(--texto);
+}
+
+.vazio button {
+  margin-top: 0.5rem;
+}
+
+.vazioZz {
+  font-family: var(--fonte-titulo);
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--ciano);
+  text-shadow: 0 0 24px rgb(63 216 255 / 0.6);
+}
